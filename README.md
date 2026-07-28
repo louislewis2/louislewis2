@@ -13,5 +13,5 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-<img src="https://github-readme-stats.vercel.app/api?username=louislewis2&show_icons=true&theme=prussian&count_private=true" width="360" /> <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=louislewis2&show_icons=true&theme=prussian&exclude_repo=react-wordle&layout=compact&count_private=true" width="275" />
+<img src="https://github-stats-extended.vercel.app/api?username=louislewis2&show_icons=true&theme=prussian&count_private=true" width="360" /> <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=louislewis2&show_icons=true&theme=prussian&exclude_repo=react-wordle&layout=compact&count_private=true" width="275" />
 ---
